@@ -308,15 +308,6 @@ $ ball-knowledge --random
 ```
 
 <details>
-<summary><b>$ cat facts.txt</b></summary>
-
-- Dijkstra designed his shortest-path algorithm in about twenty minutes at a cafe table, with no pen and paper, and later said that constraint forced it to be simple.
-- Binary search was published in 1946. The first bug-free version appeared in 1962. In 2006 the `(low + high) / 2` overflow bug turned up in the JDK's own implementation.
-- Java's `Arrays.sort` on objects uses TimSort, an algorithm Tim Peters wrote for Python in 2002.
-
-</details>
-
-<details>
 <summary><b>$ fortune</b></summary>
 
 > *"Sometimes you gotta run before you can walk."*
