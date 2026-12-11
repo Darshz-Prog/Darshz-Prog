@@ -39,7 +39,7 @@
 </td>
 <td valign="middle" align="center">
 
-<img src="assets/gojo.gif" width="240" alt="Satoru Gojo running"/>
+<img src="gojo.gif" width="240" alt="Satoru Gojo running"/>
 
 </td>
 </tr>
